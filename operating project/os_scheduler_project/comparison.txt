@@ -1,0 +1,23 @@
+CPU Scheduling Algorithms Comparison
+=============================================
+
+Algorithm: FCFS
+Average Waiting Time: 40.04
+Average Turnaround Time: 51.18
+---------------------------------------------
+Algorithm: SJF
+Average Waiting Time: 27.21
+Average Turnaround Time: 38.35
+---------------------------------------------
+Algorithm: Priority
+Average Waiting Time: 59.22
+Average Turnaround Time: 70.35
+---------------------------------------------
+Algorithm: Round Robin
+Average Waiting Time: 54.86
+Average Turnaround Time: 65.99
+---------------------------------------------
+Algorithm: Multilevel Queue
+Average Waiting Time: 62.33
+Average Turnaround Time: 73.47
+---------------------------------------------
